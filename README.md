@@ -73,12 +73,3 @@ is_favourite
 	INTEGER	Favourite flag (0 or 1)
 date_added
 	TEXT	Date the book was added
-
-
-🚀 Getting Started
-
-1. Clone this repository:bash
-git clone https://github.com/arshiabarmare/BookNestApp.git
-Use code with caution.
-2. Open the project in Android Studio.
-3. Let Gradle sync the dependencies and run the app on an Android emulator or physical device.
