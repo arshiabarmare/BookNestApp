@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E8EFE4"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📚 BookNest"
+            android:textColor="#344C3D"
+            android:textSize="27sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Explore Books"
+            android:textColor="#344C3D"
+            android:textSize="25sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Find your next favorite read."
+            android:textColor="#5C5A50"
+            android:textSize="14sp" />
+
+        <EditText
+            android:id="@+id/etSearchBooks"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#789078"
+            android:hint="Search books or authors..."
+            android:padding="12dp"
+            android:singleLine="true"
+            android:textColor="#344C3D"
+            android:textColorHint="#5C5A50" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Browse by Genre"
+            android:textColor="#344C3D"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:layout_marginEnd="8dp"
+                    android:background="#F8F5EC"
+                    android:gravity="center"
+                    android:paddingHorizontal="16dp"
+                    android:text="Fiction"
+                    android:textColor="#344C3D" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:layout_marginEnd="8dp"
+                    android:background="#F8F5EC"
+                    android:gravity="center"
+                    android:paddingHorizontal="16dp"
+                    android:text="Mystery"
+                    android:textColor="#344C3D" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:layout_marginEnd="8dp"
+                    android:background="#F8F5EC"
+                    android:gravity="center"
+                    android:paddingHorizontal="16dp"
+                    android:text="Fantasy"
+                    android:textColor="#344C3D" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:layout_marginEnd="8dp"
+                    android:background="#F8F5EC"
+                    android:gravity="center"
+                    android:paddingHorizontal="16dp"
+                    android:text="Biography"
+                    android:textColor="#344C3D" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:background="#F8F5EC"
+                    android:gravity="center"
+                    android:paddingHorizontal="16dp"
+                    android:text="History"
+                    android:textColor="#344C3D" />
+
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="26dp"
+            android:text="All Books"
+            android:textColor="#344C3D"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <!-- Book 1 -->
+        <LinearLayout
+            android:id="@+id/bookCard1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:background="#F8F5EC"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📕"
+                android:textSize="42sp" />
+
+            <TextView
+                android:id="@+id/tvBookTitle1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="The Secret Garden"
+                android:textColor="#344C3D"
+                android:textSize="19sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvBookAuthor1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Frances Hodgson Burnett"
+                android:textColor="#5C5A50"
+                android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="A story about friendship, nature and discovery."
+                android:textColor="#5C5A50"
+                android:textSize="14sp" />
+
+            <Button
+                android:id="@+id/btnViewBook1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="View Book"
+                android:textAllCaps="false"
+                android:backgroundTint="#789078" />
+
+        </LinearLayout>
+
+        <!-- Book 2 -->
+        <LinearLayout
+            android:id="@+id/bookCard2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:background="#F8F5EC"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📗"
+                android:textSize="42sp" />
+
+            <TextView
+                android:id="@+id/tvBookTitle2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pride and Prejudice"
+                android:textColor="#344C3D"
+                android:textSize="19sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvBookAuthor2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Jane Austen"
+                android:textColor="#5C5A50"
+                android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="A classic novel about relationships and society."
+                android:textColor="#5C5A50"
+                android:textSize="14sp" />
+
+            <Button
+                android:id="@+id/btnViewBook2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="View Book"
+                android:textAllCaps="false"
+                android:backgroundTint="#789078" />
+
+        </LinearLayout>
+
+        <!-- Book 3 -->
+        <LinearLayout
+            android:id="@+id/bookCard3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:background="#F8F5EC"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📘"
+                android:textSize="42sp" />
+
+            <TextView
+                android:id="@+id/tvBookTitle3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Little Women"
+                android:textColor="#344C3D"
+                android:textSize="19sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvBookAuthor3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Louisa May Alcott"
+                android:textColor="#5C5A50"
+                android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="A heartwarming story of four sisters growing up."
+                android:textColor="#5C5A50"
+                android:textSize="14sp" />
+
+            <Button
+                android:id="@+id/btnViewBook3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="View Book"
+                android:textAllCaps="false"
+                android:backgroundTint="#789078" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
